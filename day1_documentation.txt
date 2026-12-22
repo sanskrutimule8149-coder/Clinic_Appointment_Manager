@@ -1,0 +1,48 @@
+# Day 1 - Project Kickoff
+
+## Project Name
+Clinic Appointment and Token Manager
+
+## Student 1 - Project Lead
+
+## Problem Statement
+Managing patient appointments manually is
+time-consuming. It may cause double booking,
+long waiting times and confusion in token
+management.
+
+## Project Users
+1. Receptionist
+2. Doctor
+3. Patient
+
+## Project Goal
+To develop a Python and SQLite application
+that registers patients, schedules appointments
+and generates tokens in order.
+
+## Main Features
+1. Patient Registration
+2. Doctor Management
+3. Appointment Booking
+4. Token Generation
+5. Daily Schedule
+6. Appointment Cancellation
+7. Report Generation
+
+## Project Workflow
+Patient Registration
+        ↓
+Doctor Selection
+        ↓
+Appointment Booking
+        ↓
+Token Generation
+        ↓
+Daily Schedule
+
+## Technologies
+- Python
+- SQLite
+- VS Code
+- GitHub
